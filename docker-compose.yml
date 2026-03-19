@@ -1,0 +1,6 @@
+services:
+  christmas-tree-v2:
+    build: .
+    ports:
+      - "9001:80"
+    restart: always
